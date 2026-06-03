@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Mango 🇦🇷 | Aprende Finanzas Jugando</title>
+  <meta name="description" content="Una plataforma interactiva gamificada para aprender de presupuesto, ahorro e inversiones adaptada a la realidad económica de Argentina.">
+  
+  <!-- Enlaces de Estilos -->
+  <link rel="stylesheet" href="src/styles.css">
+  
+  <!-- Favicon y Estilo Móvil en Navegadores -->
+  <meta name="theme-color" content="#111827">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💸</text></svg>">
+</head>
+<body>
+
+  <!-- Contenedor del Celular Simulado en Desktop / Pantalla completa en Móvil -->
+  <div class="phone-container" id="app">
+    <!-- El contenido de la SPA se inyecta dinámicamente aquí mediante app.js -->
+    <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100%; gap: 16px;">
+      <div style="font-size: 3rem; animation: spin 2s linear infinite;">💸</div>
+      <div style="font-weight: 700; color: #9ca3af; font-family: sans-serif;">Cargando Mango...</div>
+    </div>
+  </div>
+
+  <!-- Contenedor flotante para alertas y toasts de logros conseguidos -->
+  <div id="toast-root" class="toast-container"></div>
+
+  <!-- Lógica Principal en Módulo JS -->
+  <script type="module" src="src/app.js"></script>
+
+</body>
+</html>
